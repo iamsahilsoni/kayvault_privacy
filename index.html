@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy — KayVault</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 720px;
+    margin: 40px auto;
+    padding: 0 20px;
+    color: #1a1a1a;
+    line-height: 1.6;
+    background: #fafafa;
+  }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 18px; margin-top: 32px; color: #0a5fc8; }
+  .meta { color: #777; font-size: 13px; margin-bottom: 32px; }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  code { background: #eaeaea; padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+  a { color: #0a5fc8; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy — KayVault</h1>
+<p class="meta">Last updated: <strong>2026-05-15</strong></p>
+
+<p>KayVault ("the app", "we", "our") is a cryptocurrency portfolio tracking application published by Kaysonex.</p>
+
+<p><strong>We believe privacy is a feature, not a tradeoff.</strong> This policy describes what information KayVault does and does not handle.</p>
+
+<h2>1. What we do NOT collect</h2>
+<p>KayVault does not collect, store, or transmit any personally identifiable information. Specifically, we do <strong>not</strong>:</p>
+<ul>
+  <li>Require account creation, email, phone number, or any login</li>
+  <li>Track your identity, device id, advertising id, or location</li>
+  <li>Store your portfolio data on any server we operate</li>
+  <li>Sell, share, rent, or transmit your data to third parties</li>
+  <li>Use analytics SDKs (Google Analytics, Firebase Analytics, Mixpanel, etc.)</li>
+  <li>Use advertising SDKs</li>
+</ul>
+
+<h2>2. What is stored on your device</h2>
+<p>All portfolio data (coin holdings, quantities, buy prices, notes, settings) is stored locally on your device using SQLite and AsyncStorage. This data never leaves your phone unless you explicitly use the Export feature, which generates a JSON file you share via your phone's normal sharing mechanism (email, files, Google Drive, etc.) — at your discretion.</p>
+<p>Uninstalling KayVault permanently removes all this data from your device.</p>
+
+<h2>3. Third-party price data</h2>
+<p>KayVault fetches live cryptocurrency prices from CoinGecko's public API (<a href="https://api.coingecko.com" target="_blank" rel="noopener">https://api.coingecko.com</a>). When you launch the app, your device makes HTTP requests to CoinGecko. CoinGecko may log standard request metadata (IP, user-agent, timestamps) under its own privacy policy: <a href="https://www.coingecko.com/en/privacy" target="_blank" rel="noopener">https://www.coingecko.com/en/privacy</a>.</p>
+<p>CoinGecko does <strong>not</strong> receive any of your portfolio data. The requests only contain the coin symbols you currently hold (e.g., <code>btc,eth,sol</code>), which are required to fetch their prices.</p>
+
+<h2>4. Crash reporting</h2>
+<p>KayVault does not currently include crash reporting. We may add anonymous crash reporting (Sentry / Firebase Crashlytics) in a future version. If we do, we will:</p>
+<ul>
+  <li>Update this policy with the effective date</li>
+  <li>Use only crash metadata (stack traces, OS version, device model), never portfolio contents</li>
+  <li>Allow you to opt out in Settings</li>
+</ul>
+
+<h2>5. Children</h2>
+<p>KayVault is not directed at children under 13. We do not knowingly collect information from anyone, including children.</p>
+
+<h2>6. Changes to this policy</h2>
+<p>Material changes will update the "Last updated" date above. Continued use of KayVault after a policy change constitutes acceptance.</p>
+
+<h2>7. Contact</h2>
+<p>For privacy questions: <a href="mailto:support@kaysonex.com">support@kaysonex.com</a></p>
+
+</body>
+</html>
